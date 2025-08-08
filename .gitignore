@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.bak
+[Bb]in/
+[Oo]bj/
+
+# SQL Server local database files
+*.mdf
+*.ldf
+
+# Database backup files
+*.bak
+
+# Connection strings or sensitive files
+# It's best to keep your connection strings out of version control.
+# If you have a file like 'appsettings.json' or 'Web.config' with connection strings,
+# consider adding a placeholder file and ignoring the one with sensitive data.
+Web.config
+appsettings.json

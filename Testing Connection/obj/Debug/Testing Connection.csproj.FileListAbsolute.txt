@@ -1,0 +1,7 @@
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\bin\Debug\Testing Connection.exe.config
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\bin\Debug\Testing Connection.exe
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\bin\Debug\Testing Connection.pdb
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\obj\Debug\Testing Connection.csprojAssemblyReference.cache
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\obj\Debug\Testing Connection.csproj.CoreCompileInputs.cache
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\obj\Debug\Testing Connection.exe
+C:\Programming\C# Projects\Windows forms apps\The Ultimate Questioner Program\Testing Connection\obj\Debug\Testing Connection.pdb
